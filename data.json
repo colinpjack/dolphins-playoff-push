@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-28T21:57:41.314047-05:00",
+  "generatedAt": "2026-11-29T15:23:02.352640-05:00",
   "season": 2026,
   "seasonGames": 17,
   "team": "MIA",
@@ -1151,8 +1151,8 @@
       "conferenceGame": true,
       "venue": "Hard Rock Stadium",
       "broadcast": "CBS",
-      "detail": "11/29 - 1:00 PM EST",
-      "live": false,
+      "detail": "5:41 - 3rd",
+      "live": true,
       "final": false,
       "finsWinPct": 46,
       "homeAbbr": "MIA",
@@ -1725,6 +1725,36 @@
   },
   "injuries": [
     {
+      "name": "Christian Haynes",
+      "position": "G",
+      "status": "Out",
+      "detail": ""
+    },
+    {
+      "name": "Austin Jackson",
+      "position": "OT",
+      "status": "Questionable",
+      "detail": ""
+    },
+    {
+      "name": "Justin Joly",
+      "position": "TE",
+      "status": "Out",
+      "detail": ""
+    },
+    {
+      "name": "Caedan Wallace",
+      "position": "OT",
+      "status": "Out",
+      "detail": ""
+    },
+    {
+      "name": "Malik Washington",
+      "position": "WR",
+      "status": "Out",
+      "detail": ""
+    },
+    {
       "name": "Jared Wayne",
       "position": "WR",
       "status": "Out",
@@ -1737,9 +1767,9 @@
       "detail": ""
     },
     {
-      "name": "Ronnie Harrison Jr.",
-      "position": "LB",
-      "status": "Questionable",
+      "name": "Jaylin Simpson",
+      "position": "S",
+      "status": "Out",
       "detail": ""
     },
     {
