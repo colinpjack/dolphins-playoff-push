@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-30T07:10:59.720171-05:00",
+  "generatedAt": "2026-11-30T22:01:46.798513-05:00",
   "season": 2026,
   "seasonGames": 17,
   "team": "MIA",
@@ -1715,33 +1715,15 @@
   },
   "injuries": [
     {
-      "name": "Christian Haynes",
-      "position": "G",
-      "status": "Out",
-      "detail": ""
-    },
-    {
       "name": "Austin Jackson",
       "position": "OT",
       "status": "Questionable",
       "detail": ""
     },
     {
-      "name": "Justin Joly",
-      "position": "TE",
-      "status": "Out",
-      "detail": ""
-    },
-    {
-      "name": "Caedan Wallace",
-      "position": "OT",
-      "status": "Out",
-      "detail": ""
-    },
-    {
       "name": "Malik Washington",
       "position": "WR",
-      "status": "Questionable",
+      "status": "Out",
       "detail": ""
     },
     {
@@ -1766,12 +1748,6 @@
       "name": "Ronnie Harrison Jr.",
       "position": "LB",
       "status": "Questionable",
-      "detail": ""
-    },
-    {
-      "name": "Jaylin Simpson",
-      "position": "S",
-      "status": "Out",
       "detail": ""
     },
     {
