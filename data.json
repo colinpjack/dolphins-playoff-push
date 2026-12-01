@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-30T22:01:46.798513-05:00",
+  "generatedAt": "2026-12-01T15:49:44.497028-05:00",
   "season": 2026,
   "seasonGames": 17,
   "team": "MIA",
@@ -1380,6 +1380,17 @@
       "tagClass": "need",
       "note": "A Patriots loss helps the East race.",
       "live": false
+    },
+    {
+      "date": "2026-12-13T18:00Z",
+      "homeAbbr": "MIA",
+      "awayAbbr": "CHI",
+      "homeWinPct": 26,
+      "awayWinPct": 74,
+      "interest": "Fins game",
+      "tagClass": "jays",
+      "note": "Miami is at home against the Bears.",
+      "live": false
     }
   ],
   "recent": [
@@ -1729,13 +1740,13 @@
     {
       "name": "Jared Wayne",
       "position": "WR",
-      "status": "Out",
+      "status": "Questionable",
       "detail": ""
     },
     {
       "name": "JuJu Brents",
       "position": "CB",
-      "status": "Out",
+      "status": "Questionable",
       "detail": ""
     },
     {
@@ -1753,7 +1764,7 @@
     {
       "name": "Bradley Pinion",
       "position": "P",
-      "status": "Out",
+      "status": "Questionable",
       "detail": ""
     },
     {
