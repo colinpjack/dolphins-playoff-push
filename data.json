@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-01T15:49:44.497028-05:00",
+  "generatedAt": "2026-12-02T11:42:22.307269-05:00",
   "season": 2026,
   "seasonGames": 17,
   "team": "MIA",
@@ -1732,12 +1732,6 @@
       "detail": ""
     },
     {
-      "name": "Malik Washington",
-      "position": "WR",
-      "status": "Out",
-      "detail": ""
-    },
-    {
       "name": "Jared Wayne",
       "position": "WR",
       "status": "Questionable",
@@ -1751,12 +1745,6 @@
     },
     {
       "name": "Willie Gay Jr.",
-      "position": "LB",
-      "status": "Questionable",
-      "detail": ""
-    },
-    {
-      "name": "Ronnie Harrison Jr.",
       "position": "LB",
       "status": "Questionable",
       "detail": ""
@@ -1776,6 +1764,12 @@
     {
       "name": "Zeek Biggers",
       "position": "DT",
+      "status": "Injured Reserve",
+      "detail": ""
+    },
+    {
+      "name": "Ronnie Harrison Jr.",
+      "position": "LB",
       "status": "Injured Reserve",
       "detail": ""
     },
@@ -1806,6 +1800,12 @@
     {
       "name": "Cole Turner",
       "position": "TE",
+      "status": "Injured Reserve",
+      "detail": ""
+    },
+    {
+      "name": "Malik Washington",
+      "position": "WR",
       "status": "Injured Reserve",
       "detail": ""
     },
