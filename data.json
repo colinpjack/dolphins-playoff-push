@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-02T11:42:22.307269-05:00",
+  "generatedAt": "2026-12-03T13:43:52.501871-05:00",
   "season": 2026,
   "seasonGames": 17,
   "team": "MIA",
@@ -1726,6 +1726,24 @@
   },
   "injuries": [
     {
+      "name": "Aaron Brewer",
+      "position": "C",
+      "status": "Questionable",
+      "detail": ""
+    },
+    {
+      "name": "Greg Dulcich",
+      "position": "TE",
+      "status": "Questionable",
+      "detail": ""
+    },
+    {
+      "name": "Ollie Gordon II",
+      "position": "RB",
+      "status": "Questionable",
+      "detail": ""
+    },
+    {
       "name": "Austin Jackson",
       "position": "OT",
       "status": "Questionable",
@@ -1738,6 +1756,12 @@
       "detail": ""
     },
     {
+      "name": "Zayne Anderson",
+      "position": "S",
+      "status": "Questionable",
+      "detail": ""
+    },
+    {
       "name": "JuJu Brents",
       "position": "CB",
       "status": "Questionable",
@@ -1746,6 +1770,36 @@
     {
       "name": "Willie Gay Jr.",
       "position": "LB",
+      "status": "Questionable",
+      "detail": ""
+    },
+    {
+      "name": "Chris Johnson",
+      "position": "CB",
+      "status": "Questionable",
+      "detail": ""
+    },
+    {
+      "name": "Jason Marshall Jr.",
+      "position": "CB",
+      "status": "Questionable",
+      "detail": ""
+    },
+    {
+      "name": "Jacob Rodriguez",
+      "position": "LB",
+      "status": "Questionable",
+      "detail": ""
+    },
+    {
+      "name": "Jaylin Simpson",
+      "position": "S",
+      "status": "Questionable",
+      "detail": ""
+    },
+    {
+      "name": "Dante Trader Jr.",
+      "position": "S",
       "status": "Questionable",
       "detail": ""
     },
