@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-04T04:53:46.575503-05:00",
+  "generatedAt": "2026-12-04T13:55:16.098959-05:00",
   "season": 2026,
   "seasonGames": 17,
   "team": "MIA",
@@ -1740,13 +1740,13 @@
     {
       "name": "Austin Jackson",
       "position": "OT",
-      "status": "Questionable",
+      "status": "Out",
       "detail": ""
     },
     {
       "name": "Jared Wayne",
       "position": "WR",
-      "status": "Questionable",
+      "status": "Out",
       "detail": ""
     },
     {
@@ -1800,7 +1800,7 @@
     {
       "name": "Bradley Pinion",
       "position": "P",
-      "status": "Questionable",
+      "status": "Out",
       "detail": ""
     },
     {
