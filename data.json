@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-04T13:55:16.098959-05:00",
+  "generatedAt": "2026-12-04T20:42:24.238689-05:00",
   "season": 2026,
   "seasonGames": 17,
   "team": "MIA",
@@ -1732,12 +1732,6 @@
       "detail": ""
     },
     {
-      "name": "Greg Dulcich",
-      "position": "TE",
-      "status": "Questionable",
-      "detail": ""
-    },
-    {
       "name": "Austin Jackson",
       "position": "OT",
       "status": "Out",
@@ -1764,36 +1758,6 @@
     {
       "name": "Willie Gay Jr.",
       "position": "LB",
-      "status": "Questionable",
-      "detail": ""
-    },
-    {
-      "name": "Chris Johnson",
-      "position": "CB",
-      "status": "Questionable",
-      "detail": ""
-    },
-    {
-      "name": "Jason Marshall Jr.",
-      "position": "CB",
-      "status": "Questionable",
-      "detail": ""
-    },
-    {
-      "name": "Jacob Rodriguez",
-      "position": "LB",
-      "status": "Questionable",
-      "detail": ""
-    },
-    {
-      "name": "Jaylin Simpson",
-      "position": "S",
-      "status": "Questionable",
-      "detail": ""
-    },
-    {
-      "name": "Dante Trader Jr.",
-      "position": "S",
       "status": "Questionable",
       "detail": ""
     },
