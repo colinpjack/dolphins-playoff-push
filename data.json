@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07T16:42:51.424283-05:00",
+  "generatedAt": "2026-12-08T14:43:02.234459-05:00",
   "season": 2026,
   "seasonGames": 17,
   "team": "MIA",
@@ -1735,7 +1735,7 @@
     {
       "name": "Austin Jackson",
       "position": "OT",
-      "status": "Out",
+      "status": "Questionable",
       "detail": ""
     },
     {
@@ -1747,19 +1747,19 @@
     {
       "name": "Jared Wayne",
       "position": "WR",
-      "status": "Out",
+      "status": "Questionable",
       "detail": ""
     },
     {
       "name": "JuJu Brents",
       "position": "CB",
-      "status": "Out",
+      "status": "Questionable",
       "detail": ""
     },
     {
       "name": "Willie Gay Jr.",
       "position": "LB",
-      "status": "Out",
+      "status": "Questionable",
       "detail": ""
     },
     {
@@ -1771,7 +1771,7 @@
     {
       "name": "Bradley Pinion",
       "position": "P",
-      "status": "Out",
+      "status": "Questionable",
       "detail": ""
     },
     {
