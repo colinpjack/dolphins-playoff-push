@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-09T13:48:06.906150-05:00",
+  "generatedAt": "2026-12-10T03:11:17.240966-05:00",
   "season": 2026,
   "seasonGames": 17,
   "team": "MIA",
@@ -1745,6 +1745,12 @@
       "detail": ""
     },
     {
+      "name": "Zayne Anderson",
+      "position": "S",
+      "status": "Questionable",
+      "detail": ""
+    },
+    {
       "name": "JuJu Brents",
       "position": "CB",
       "status": "Questionable",
@@ -1752,6 +1758,18 @@
     },
     {
       "name": "Willie Gay Jr.",
+      "position": "LB",
+      "status": "Questionable",
+      "detail": ""
+    },
+    {
+      "name": "Dante Trader Jr.",
+      "position": "S",
+      "status": "Questionable",
+      "detail": ""
+    },
+    {
+      "name": "Jackson Woodard",
       "position": "LB",
       "status": "Questionable",
       "detail": ""
