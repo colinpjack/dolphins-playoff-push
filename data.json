@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-15T11:58:48.874579-05:00",
+  "generatedAt": "2026-12-16T02:57:49.389162-05:00",
   "season": 2026,
   "seasonGames": 17,
   "team": "MIA",
@@ -1748,12 +1748,6 @@
     {
       "name": "Will Kacmarek",
       "position": "TE",
-      "status": "Questionable",
-      "detail": ""
-    },
-    {
-      "name": "Jared Wayne",
-      "position": "WR",
       "status": "Questionable",
       "detail": ""
     },
