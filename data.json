@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T19:51:59.052660-05:00",
+  "generatedAt": "2026-12-17T14:14:40.952222-05:00",
   "season": 2026,
   "seasonGames": 17,
   "team": "MIA",
@@ -1760,12 +1760,6 @@
     {
       "name": "Chop Robinson",
       "position": "LB",
-      "status": "Questionable",
-      "detail": ""
-    },
-    {
-      "name": "Jaylin Simpson",
-      "position": "S",
       "status": "Questionable",
       "detail": ""
     },
