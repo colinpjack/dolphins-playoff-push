@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T18:32:46.621290-05:00",
+  "generatedAt": "2026-12-19T13:44:01.246251-05:00",
   "season": 2026,
   "seasonGames": 17,
   "team": "MIA",
@@ -1826,12 +1826,6 @@
     {
       "name": "Malik Washington",
       "position": "WR",
-      "status": "Injured Reserve",
-      "detail": ""
-    },
-    {
-      "name": "Malik Willis",
-      "position": "QB",
       "status": "Injured Reserve",
       "detail": ""
     }
