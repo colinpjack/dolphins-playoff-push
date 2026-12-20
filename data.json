@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T12:10:34.674967-05:00",
+  "generatedAt": "2026-12-20T15:41:02.773109-05:00",
   "season": 2026,
   "seasonGames": 17,
   "team": "MIA",
@@ -1151,8 +1151,8 @@
       "conferenceGame": false,
       "venue": "Lambeau Field",
       "broadcast": "Fox",
-      "detail": "12/20 - 1:00 PM EST",
-      "live": false,
+      "detail": "4:12 - 4th",
+      "live": true,
       "final": false,
       "finsWinPct": 27,
       "homeAbbr": "GB",
@@ -1743,6 +1743,24 @@
       "name": "Christian Haynes",
       "position": "G",
       "status": "Out",
+      "detail": ""
+    },
+    {
+      "name": "Jalen Reagor",
+      "position": "WR",
+      "status": "Questionable",
+      "detail": ""
+    },
+    {
+      "name": "Jonah Savaiinaea",
+      "position": "G",
+      "status": "Questionable",
+      "detail": ""
+    },
+    {
+      "name": "Zayne Anderson",
+      "position": "S",
+      "status": "Questionable",
       "detail": ""
     },
     {
