@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T12:50:14.539288-05:00",
+  "generatedAt": "2026-12-23T17:47:59.119863-05:00",
   "season": 2026,
   "seasonGames": 17,
   "team": "MIA",
@@ -1743,12 +1743,24 @@
     {
       "name": "Jonah Savaiinaea",
       "position": "G",
-      "status": "Doubtful",
+      "status": "Questionable",
       "detail": ""
     },
     {
       "name": "Jaylen Wright",
       "position": "RB",
+      "status": "Questionable",
+      "detail": ""
+    },
+    {
+      "name": "Zayne Anderson",
+      "position": "S",
+      "status": "Questionable",
+      "detail": ""
+    },
+    {
+      "name": "JuJu Brents",
+      "position": "CB",
       "status": "Questionable",
       "detail": ""
     },
