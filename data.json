@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T05:13:11.629021-05:00",
+  "generatedAt": "2026-12-25T17:08:16.367445-05:00",
   "season": 2026,
   "seasonGames": 17,
   "team": "MIA",
@@ -1668,8 +1668,8 @@
         "name": "Chicago Bears",
         "nickname": "Bears",
         "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/chi.png",
-        "record": "11-3",
-        "pct": 0.7857142857142857
+        "record": "12-3",
+        "pct": 0.8
       },
       "divisionGame": false,
       "conferenceGame": false,
@@ -1697,8 +1697,8 @@
         "name": "Green Bay Packers",
         "nickname": "Packers",
         "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/gb.png",
-        "record": "8-6",
-        "pct": 0.5714285714285714
+        "record": "8-7",
+        "pct": 0.5333333333333333
       },
       "divisionGame": false,
       "conferenceGame": false,
@@ -1729,44 +1729,26 @@
   },
   "injuries": [
     {
-      "name": "Ollie Gordon II",
-      "position": "RB",
-      "status": "Questionable",
-      "detail": ""
-    },
-    {
       "name": "Jalen Reagor",
       "position": "WR",
-      "status": "Doubtful",
+      "status": "Out",
       "detail": ""
     },
     {
       "name": "Jonah Savaiinaea",
       "position": "G",
-      "status": "Questionable",
-      "detail": ""
-    },
-    {
-      "name": "Jaylen Wright",
-      "position": "RB",
-      "status": "Questionable",
+      "status": "Out",
       "detail": ""
     },
     {
       "name": "Zayne Anderson",
       "position": "S",
-      "status": "Questionable",
+      "status": "Out",
       "detail": ""
     },
     {
       "name": "JuJu Brents",
       "position": "CB",
-      "status": "Questionable",
-      "detail": ""
-    },
-    {
-      "name": "Dante Trader Jr.",
-      "position": "S",
       "status": "Questionable",
       "detail": ""
     },
