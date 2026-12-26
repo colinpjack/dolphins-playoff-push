@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-26T03:59:29.437608-05:00",
+  "generatedAt": "2026-12-26T18:32:58.416484-05:00",
   "season": 2026,
   "seasonGames": 17,
   "team": "MIA",
@@ -1753,6 +1753,12 @@
       "detail": ""
     },
     {
+      "name": "Trey Moore",
+      "position": "LB",
+      "status": "Questionable",
+      "detail": ""
+    },
+    {
       "name": "De'Von Achane",
       "position": "RB",
       "status": "Injured Reserve",
@@ -1791,12 +1797,6 @@
     {
       "name": "Rodney McGraw",
       "position": "DE",
-      "status": "Injured Reserve",
-      "detail": ""
-    },
-    {
-      "name": "Trey Moore",
-      "position": "LB",
       "status": "Injured Reserve",
       "detail": ""
     },
