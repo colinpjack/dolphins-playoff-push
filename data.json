@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T21:35:06.257431-05:00",
+  "generatedAt": "2026-12-26T03:59:29.437608-05:00",
   "season": 2026,
   "seasonGames": 17,
   "team": "MIA",
@@ -184,7 +184,7 @@
     {
       "stat": "TOP",
       "label": "Time of possession",
-      "value": "28:07",
+      "value": "28:09",
       "detail": "Per game. Thirty minutes is a split clock.",
       "direction": "flat"
     }
