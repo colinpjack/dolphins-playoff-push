@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-26T21:47:19.365107-05:00",
+  "generatedAt": "2026-12-27T05:02:16.731752-05:00",
   "season": 2026,
   "seasonGames": 17,
   "team": "MIA",
@@ -1407,8 +1407,8 @@
         "name": "Minnesota Vikings",
         "nickname": "Vikings",
         "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/min.png",
-        "record": "10-4",
-        "pct": 0.7142857142857143
+        "record": "10-5",
+        "pct": 0.6666666666666666
       },
       "divisionGame": false,
       "conferenceGame": false,
