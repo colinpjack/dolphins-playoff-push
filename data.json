@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-27T05:02:16.731752-05:00",
+  "generatedAt": "2026-12-27T11:53:41.724065-05:00",
   "season": 2026,
   "seasonGames": 17,
   "team": "MIA",
@@ -1729,6 +1729,18 @@
   },
   "injuries": [
     {
+      "name": "Brady Cook",
+      "position": "QB",
+      "status": "Out",
+      "detail": ""
+    },
+    {
+      "name": "Alan Herron",
+      "position": "OT",
+      "status": "Out",
+      "detail": ""
+    },
+    {
       "name": "Jalen Reagor",
       "position": "WR",
       "status": "Out",
@@ -1741,6 +1753,12 @@
       "detail": ""
     },
     {
+      "name": "Carlos Washington Jr.",
+      "position": "RB",
+      "status": "Out",
+      "detail": ""
+    },
+    {
       "name": "Zayne Anderson",
       "position": "S",
       "status": "Out",
@@ -1749,13 +1767,7 @@
     {
       "name": "JuJu Brents",
       "position": "CB",
-      "status": "Questionable",
-      "detail": ""
-    },
-    {
-      "name": "Trey Moore",
-      "position": "LB",
-      "status": "Questionable",
+      "status": "Out",
       "detail": ""
     },
     {
