@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T05:44:05.323158-05:00",
+  "generatedAt": "2026-12-29T13:42:24.078521-05:00",
   "season": 2026,
   "seasonGames": 17,
   "team": "MIA",
@@ -1738,13 +1738,13 @@
     {
       "name": "Jalen Reagor",
       "position": "WR",
-      "status": "Out",
+      "status": "Questionable",
       "detail": ""
     },
     {
       "name": "Jonah Savaiinaea",
       "position": "G",
-      "status": "Out",
+      "status": "Questionable",
       "detail": ""
     },
     {
@@ -1756,13 +1756,13 @@
     {
       "name": "Zayne Anderson",
       "position": "S",
-      "status": "Out",
+      "status": "Questionable",
       "detail": ""
     },
     {
       "name": "JuJu Brents",
       "position": "CB",
-      "status": "Out",
+      "status": "Questionable",
       "detail": ""
     },
     {
