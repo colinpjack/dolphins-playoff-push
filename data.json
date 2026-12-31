@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T19:22:24.208455-05:00",
+  "generatedAt": "2026-12-30T20:53:27.999476-05:00",
   "season": 2026,
   "seasonGames": 17,
   "team": "MIA",
@@ -1730,6 +1730,12 @@
   },
   "injuries": [
     {
+      "name": "Ollie Gordon II",
+      "position": "RB",
+      "status": "Questionable",
+      "detail": ""
+    },
+    {
       "name": "Jarrett Kingston",
       "position": "OT",
       "status": "Questionable",
@@ -1761,6 +1767,24 @@
     },
     {
       "name": "Jacob Rodriguez",
+      "position": "LB",
+      "status": "Questionable",
+      "detail": ""
+    },
+    {
+      "name": "Michael Taaffe",
+      "position": "S",
+      "status": "Questionable",
+      "detail": ""
+    },
+    {
+      "name": "Dante Trader Jr.",
+      "position": "S",
+      "status": "Questionable",
+      "detail": ""
+    },
+    {
+      "name": "Jackson Woodard",
       "position": "LB",
       "status": "Questionable",
       "detail": ""
